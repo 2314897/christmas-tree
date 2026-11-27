@@ -2,6 +2,10 @@
 
 A single-file, dependency-free particle Christmas tree. Pure Canvas 2D, no build step, no CDN — one `index.html` and it runs.
 
+## Live demo
+
+👉 https://2314897.github.io/christmas-tree/
+
 ## Demo
 
 Open `index.html` in any modern browser, or serve it locally:
